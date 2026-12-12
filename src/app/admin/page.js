@@ -1,0 +1,2 @@
+import AdminLayout from "@/components/admin/AdminLayout";
+export default function Page() { return <AdminLayout><h1>Dashboard</h1><p>Administration overview. No live database is connected.</p><div className="adminCards"><article><strong>Homepage</strong><span>Content management</span></article><article><strong>Enquiries</strong><span>Protected contact submissions</span></article><article><strong>Volunteers</strong><span>Protected registrations</span></article></div></AdminLayout>; }
