@@ -4,9 +4,9 @@ export default function Footer() {
   return (
     <footer className="siteFooter">
       <div className="container footerGrid">
-        <div>
+        <div className="footerIdentity">
           <strong>Wazir Education Society</strong>
-          <p>Education as a tool for a stronger future.</p>
+          <p>Quality education and opportunity for every learner.</p>
           <div className="socialLinks" aria-label="Social media">
             <a href="https://www.linkedin.com/company/wazir-education-society/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.facebook.com/WazirEducationSociety/" target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -20,6 +20,15 @@ export default function Footer() {
             <Link href="/governance-reports">Governance & Reports</Link>
             <Link href="/impact">Our Impact</Link>
             <Link href="/contact">Contact Us</Link>
+            <Link href="/community-outreach-program">Community</Link>
+          </nav>
+          <nav aria-label="Projects and programmes links">
+            <strong>Projects &amp; Programmes</strong>
+            <Link href="/clas-computer-literacy-at-school">CLAS – Computer Literacy at School</Link>
+            <Link href="/mentorship">Mentorship</Link>
+            <Link href="/dhanpuri-public-school">Dhanpuri Public School</Link>
+            <Link href="/wes-academy">WES Academy</Link>
+            <Link href="/projects">All programmes</Link>
           </nav>
           <nav aria-label="Get involved links">
             <strong>Get involved</strong>

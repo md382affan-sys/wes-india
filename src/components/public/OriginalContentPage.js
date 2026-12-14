@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "./Header";
 import Footer from "./Footer";
+import MediaEnhancer from "./MediaEnhancer";
 import {
   extractedCategories,
   formatPostDate,
@@ -36,6 +37,7 @@ export default function OriginalContentPage({
     <>
       <Header />
       <main className="sourcePage" id="content">
+        <MediaEnhancer />
         {(!hasOriginalHeading || isArticle) && (
           <header className="sourcePageHeader">
             <div className="container">

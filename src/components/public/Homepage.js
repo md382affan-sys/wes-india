@@ -20,7 +20,7 @@ const slides = [
     description:
       "“ALONE WE CAN DO SO LITTLE, TOGETHER WE CAN DO SO MUCH.”\nBecome a Volunteer today.",
     action: "Get Involved",
-    href: "/get-involved/contribute",
+    href: "/contribute",
     image: "/images/home/hero-volunteer.jpg",
     imageAlt: "Arif-with-Students",
   },
@@ -38,7 +38,7 @@ const slides = [
     description:
       '"CLAS (Computer Literacy At School)" To make the roots stronger we focus on primary school students. We teach computers at primary schools in a fun way. "WISE- Academy" & "GPS Adopt A School (Government Primary School)". "Dhanpuri Public School" A school to provide education',
     action: "Our programme",
-    href: "/projects",
+    href: "/wes-programme",
     image: "/images/home/hero-programmes-landscape.jpg",
     imageAlt: "Teacher teaching students at school",
   },
@@ -56,18 +56,24 @@ const slides = [
 const featureCards = [
   {
     title: "Better Education",
-    alt: "Image",
+    alt: "Students learning together",
     src: "/images/home/image-12.png",
+    description:
+      "WES brings structured, practical learning opportunities to children through school and community programmes.",
   },
   {
     title: "Empowering Girls Through Education",
-    alt: "Book",
+    alt: "Girl represented in WES education work",
     src: "/images/home/image-13.png",
+    description:
+      "The organisation supports equitable access so girls can learn, participate and build confident futures.",
   },
   {
     title: "Offer Free Education",
-    alt: "School",
+    alt: "WES educational support",
     src: "/images/home/image-14.png",
+    description:
+      "WES provides education-focused initiatives designed to reduce barriers for learners who need support.",
   },
 ];
 
@@ -402,6 +408,7 @@ export default function Homepage() {
                   />
                 </div>
                 <h3>{feature.title}</h3>
+                <p>{feature.description}</p>
               </article>
             ))}
           </div>
@@ -444,7 +451,7 @@ export default function Homepage() {
             </h2>
             <p>MAKE A DIFFERENCE TODAY</p>
           </div>
-          <Link className={styles.contributeAction} href="/get-involved/contribute">
+          <Link className={styles.contributeAction}           href="/contribute">
             Contribute Now
             <ArrowIcon direction="right" />
           </Link>

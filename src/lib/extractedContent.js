@@ -401,7 +401,7 @@ export function renderExtractedHtml(rawHtml) {
     )
     .replace(/\s+on[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
     .replace(/\s+(action|formaction)\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
-    .replace(/\s+data-[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "");
+    .replace(/\s+data-(?!elementor-lightbox-video\b)[a-z0-9_-]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "");
 
   html = localizeSourceLinks(html);
   html = html.replace(/<a\b([^>]*)target=(["'])_blank\2([^>]*)>/gi, (tag) =>
